@@ -1,0 +1,6 @@
+a=input("enter the name:")
+b=input("enter the age")
+c= input("enter the marks:")
+print("welcome",a)
+print("age=",b)
+print("marks=",c)
